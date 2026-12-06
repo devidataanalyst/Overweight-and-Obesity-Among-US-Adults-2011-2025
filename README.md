@@ -11,3 +11,9 @@ Women's obesity has overtaken men's. In 2011 the rates were almost equal (27.1% 
 New York example. Obesity rose from about 24.5% to 28.5% while overweight stayed near 35%. Obesity increased more among women (23.7% to 29.6%) than men (25.3% to 27.5%).
 A shift between categories. Obesity rose faster than overweight fell, which suggests a shift towards the higher weight category rather than an overall improvement.
 
+## Data Source
+CDC, Nutrition, Physical Activity, and Obesity – Behavioral Risk Factor Surveillance System (BRFSS)
+https://data.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Behavioral/hn4x-zwk7/about_data
+Size: about 118,500 rows covering 2011–2025.
+Coverage: the 50 states, the District of Columbia, a national figure, and three territories (Guam, Puerto Rico, US Virgin Islands).
+Downloaded: 28 September 2026
