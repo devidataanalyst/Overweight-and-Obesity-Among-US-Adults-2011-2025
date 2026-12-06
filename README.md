@@ -1,10 +1,10 @@
-#Overweight and Obesity Among US Adults, 2011–2025 : An interactive Excel dashboard using CDC BRFSS data
+# Overweight and Obesity Among US Adults, 2011–2025 : An interactive Excel dashboard using CDC BRFSS data
 
-##Overview
+## Overview
 
 This project explores how overweight and obesity prevalence among US adults has changed between 2011 and 2025, state by state. A year slicer lets the viewer pick any year and see the states with the highest and lowest prevalence, a national benchmark, and a comparison across all states.
 
-##Key findings
+## Key findings
 
 Nationally, obesity has risen while overweight has eased. Obesity prevalence increased from 27.4% in 2011 to 33.5% in 2025. Overweight prevalence moved from 35.8% to 34.7%. The gap between the two narrowed from about 8 percentage points to about 1.
 Women's obesity has overtaken men's. In 2011 the rates were almost equal (27.1% of women, 27.8% of men). By 2025 they were 34.3% for women and 32.7% for men. Overweight remains much higher among men (39.7% in 2025) than women (29.5%).
