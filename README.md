@@ -14,6 +14,9 @@ A shift between categories. Obesity rose faster than overweight fell, which sugg
 ## Data Source
 CDC, Nutrition, Physical Activity, and Obesity – Behavioral Risk Factor Surveillance System (BRFSS)
 https://data.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Behavioral/hn4x-zwk7/about_data
-Size: about 118,500 rows covering 2011–2025.
-Coverage: the 50 states, the District of Columbia, a national figure, and three territories (Guam, Puerto Rico, US Virgin Islands).
+
+Size: about 118,500 rows covering 2011–2025
+
+Coverage: the 50 states, the District of Columbia, a national figure, and three territories (Guam, Puerto Rico, US Virgin Islands)
+
 Downloaded: 28 September 2026
